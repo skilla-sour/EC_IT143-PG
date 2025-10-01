@@ -1,0 +1,1 @@
+Question: Which restaurant chains have the most locations in the dataset?

@@ -1,0 +1,1 @@
+Answer: We can group the data by chain and count how many times each chain appears.
